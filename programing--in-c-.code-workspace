@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"uri": "vscode-remote://codespaces+special-succotash-7v4jq5pr469jfr75j/workspaces/programing--in-c-"
+		}
+	],
+	"remoteAuthority": "codespaces+special-succotash-7v4jq5pr469jfr75j",
+	"settings": {
+		"files.associations": {
+			"stdio.h": "c"
+		}
+	}
+}
